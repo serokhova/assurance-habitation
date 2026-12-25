@@ -79,7 +79,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"name\": \"Sophie Martin\",\n  \"email\": \"sophie.martin.\" + Date.now() + \"@example.com\",\n  \"phoneNumber\": \"+33612345678\"\n}"
+              "raw": "{\n  \"name\": \"Sophie Martin\",\n  \"email\": \"sophie.martin.{{$timestamp}}@example.com\",\n  \"phoneNumber\": \"+33612345678\"\n}"
             },
             "url": {
               "raw": "{{assurance_url}}/users",
@@ -125,7 +125,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"name\": \"Sophie Martin-Dubois\",\n  \"email\": \"sophie.updated@example.com\",\n  \"phoneNumber\": \"+33698765432\"\n}"
+              "raw": "{\n  \"name\": \"Sophie Martin-Dubois\",\n  \"email\": \"sophie.updated.{{$timestamp}}@example.com\",\n  \"phoneNumber\": \"+33698765432\"\n}"
             },
             "url": {
               "raw": "{{assurance_url}}/users/{{user_id}}",
@@ -179,7 +179,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"street\": \"15 Avenue des Champs-Élysées\",\n  \"city\": \"Paris\",\n  \"country\": \"France\",\n  \"postalCode\": \"75008\",\n  \"type\": \"APARTMENT\",\n  \"surfaceArea\": 85,\n  \"roomCount\": 4,\n  \"userId\": {{user_id}}\n}"
+              "raw": "{\n  \"street\": \"15 Avenue des Champs-Élysées\",\n  \"city\": \"Paris\",\n  \"country\": \"France\",\n  \"postalCode\": \"75008\",\n  \"type\": \"appartment\",\n  \"surfaceArea\": 85,\n  \"roomCount\": 4,\n  \"userId\": {{user_id}}\n}"
             },
             "url": {
               "raw": "{{assurance_url}}/accommodations",
@@ -236,7 +236,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"street\": \"15 Bis Avenue des Champs-Élysées\",\n  \"city\": \"Paris\",\n  \"country\": \"France\",\n  \"postalCode\": \"75008\",\n  \"type\": \"APARTMENT\",\n  \"surfaceArea\": 90,\n  \"roomCount\": 4,\n  \"userId\": {{user_id}}\n}"
+              "raw": "{\n  \"street\": \"15 Bis Avenue des Champs-Élysées\",\n  \"city\": \"Paris\",\n  \"country\": \"France\",\n  \"postalCode\": \"75008\",\n  \"type\": \"appartment\",\n  \"surfaceArea\": 90,\n  \"roomCount\": 4,\n  \"userId\": {{user_id}}\n}"
             },
             "url": {
               "raw": "{{assurance_url}}/accommodations/{{accommodation_id}}",
@@ -389,7 +389,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"startDate\": \"2026-01-01\",\n  \"endDate\": \"2027-01-01\",\n  \"formula\": \"STANDARD\",\n  \"accommodationId\": {{accommodation_id}},\n  \"coverageIds\": [1, 2]\n}"
+              "raw": "{\n  \"startDate\": \"2026-01-01\",\n  \"endDate\": \"2027-01-01\",\n  \"formula\": \"standard\",\n  \"accommodationId\": {{accommodation_id}},\n  \"coverageIds\": [1, 2]\n}"
             },
             "url": {
               "raw": "{{assurance_url}}/contracts",
@@ -435,7 +435,7 @@
             ],
             "body": {
               "mode": "raw",
-              "raw": "{\n  \"startDate\": \"2026-01-01\",\n  \"endDate\": \"2027-06-30\",\n  \"formula\": \"PREMIUM\",\n  \"accommodationId\": {{accommodation_id}},\n  \"coverageIds\": [1, 2, 3]\n}"
+              "raw": "{\n  \"startDate\": \"2026-01-01\",\n  \"endDate\": \"2027-06-30\",\n  \"formula\": \"premium\",\n  \"accommodationId\": {{accommodation_id}},\n  \"coverageIds\": [1, 2, 3]\n}"
             },
             "url": {
               "raw": "{{assurance_url}}/contracts/{{contract_id}}",
